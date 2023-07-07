@@ -13,6 +13,7 @@
     }
   }
 }
+```
 ## API module configuration
 ### `api.url` // TODO: rate limits ?
 URL of the foxify options server
