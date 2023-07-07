@@ -1,0 +1,1 @@
+* [Foxify Options Documentation](https://docs.foxify.trade/foxify-options)
