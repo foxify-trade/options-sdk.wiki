@@ -22,11 +22,11 @@ Token to access API // TODO: add generate link
 
 ## Contracts module configuration
 
-## `contracts.rpc`
-### What is Ethereum JSON-RPC
+### `contracts.rpc`
+#### What is Ethereum JSON-RPC
 JSON-RPC is a simple remote procedure call protocol encoded in JSON (Extensible Markup Language), over the HTTP 1.1 protocol. The Ethereum JSON-RPC API is implemented as a set of Web3 object methods that allow clients to interact with the Ethereum blockchain.
 
-### Where RPC url can be found
+#### Where RPC url can be found
 
 * Public RPC
 To access a public RPC URL, you can refer to [chainlist.org](https://chainlist.org/?search=42161). This website provides a list of public RPC URLs that you can use for your decentralized exchange SDK. Public RPC URLs are typically suitable for small to medium-sized projects utilizing the SDK.
@@ -34,11 +34,11 @@ To access a public RPC URL, you can refer to [chainlist.org](https://chainlist.o
 If you require higher reliability and throughput, you have the option to subscribe to paid RPC providers. Private RPC providers offer enhanced performance and stability. However, it's worth noting that public RPC URLs are usually sufficient for most small and medium-sized projects using the SDK. For larger projects, you may consider utilizing private nodes.
 
 
-##### List of recommended RPC providers.
+###### List of recommended RPC providers.
 * [NodeReal MegaNode](https://nodereal.io/meganode) (*has free subscription with normal limits*)
 * [QuickNode](https://quicknode.com)
 
-## `contracts.privateKey`
+### `contracts.privateKey`
 An Ethereum private key is a randomly generated 256-bit (64-character hexadecimal) number that serves as a unique identifier and secret key for an Ethereum account. It is a crucial component in accessing and controlling the funds and smart contracts associated with the account.
 
 To generate an Ethereum private key, you can use various Ethereum wallet software or hardware wallets. Here are some popular options where you can obtain or generate an Ethereum private key:
