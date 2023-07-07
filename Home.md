@@ -4,8 +4,15 @@ Foxify is a first of its kind, decentralized trading platform offering peer to p
 ## What for SDK was created
 This SDK has been specifically developed to simplify the process of trading on decentralized exchanges, which are built on blockchain technology. By leveraging the capabilities of this SDK, individuals can easily and efficiently participate in decentralized exchanges, eliminating the complexities traditionally associated with manual trading. The SDK empowers users by providing intuitive tools and streamlined functionalities, enabling them to seamlessly engage in trading activities on decentralized platforms.
 
-## Getting Started
+## Getting Started // TODO:
 * Quick start
 * Installation
 * Configuration
 * Examples
+
+## SDK Modules
+The SDK consists of 2 modules: API & contracts. 
+### API module
+The API module facilitates the retrieval of indexed information through API calls. While it is possible to fetch information directly from the contracts, utilizing the API module proves to be a more efficient approach for obtaining relative or filtered data. By leveraging the backend infrastructure, which assumes the responsibility of indexing, the API module offers greater flexibility and performance in retrieving the required information.
+
+The API module acts as a bridge between the SDK and the backend, enabling developers to access and retrieve specific data through well-defined API endpoints. This approach enhances the usability and effectiveness of the SDK by providing users with a streamlined and simplified way to access the desired information from the decentralized exchange.
