@@ -35,5 +35,5 @@ If you require higher reliability and throughput, you have the option to subscri
 
 
 ##### List of recommended RPC providers.
-* [NodeReal MegaNode](https://nodereal.io/meganode) *has free subscription with normal limits*
+* [NodeReal MegaNode](https://nodereal.io/meganode) (*has free subscription with normal limits*)
 * [QuickNode](https://quicknode.com)
