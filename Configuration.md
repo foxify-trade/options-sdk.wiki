@@ -56,3 +56,6 @@ To generate an Ethereum private key, you can use various Ethereum wallet softwar
 Generating a private key manually requires a strong understanding of random number generation, entropy sources, and secure key management practices.**
 
 When using wallet software or hardware wallets, it's important to follow the instructions provided by the respective wallet provider for generating an Ethereum private key. They typically guide you through the account creation process, including the generation of a private key.
+
+### `contracts.address`
+Describes smartcontract addresses that should be used.
