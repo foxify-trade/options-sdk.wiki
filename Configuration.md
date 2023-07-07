@@ -28,9 +28,9 @@ JSON-RPC is a simple remote procedure call protocol encoded in JSON (Extensible 
 
 ### Where RPC url can be found
 
-#### Public RPC
+* Public RPC
 To access a public RPC URL, you can refer to [chainlist.org](https://chainlist.org/?search=42161). This website provides a list of public RPC URLs that you can use for your decentralized exchange SDK. Public RPC URLs are typically suitable for small to medium-sized projects utilizing the SDK.
-#### Private RPC
+* Private RPC
 If you require higher reliability and throughput, you have the option to subscribe to paid RPC providers. Private RPC providers offer enhanced performance and stability. However, it's worth noting that public RPC URLs are usually sufficient for most small and medium-sized projects using the SDK. For larger projects, you may consider utilizing private nodes.
 
 
