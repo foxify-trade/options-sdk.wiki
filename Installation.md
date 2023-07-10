@@ -6,13 +6,13 @@ yarn add @foxify.trade/options-sdk
 npm i @foxify.trade/options-sdk
 ```
 # Build from source
-1. Install dependencies
+1. nstall dependencies
 ```
 yarn
 ```
 1. Generate API code from OpenApi
 ```
-1. generate-api
+yarn generate-api
 ```
 1. Build
 ```
