@@ -1,6 +1,11 @@
 # Parameters and responses
-For now it is available in typescript typings.
-You can also check the solidity contracts source code.
+Currently, the available specifications are provided in TypeScript typings. Additionally, you have the option to refer to the source code of the Solidity contracts for further details.
+
+# Gas estimation
+To estimate gas usage, we utilize a Gas Station mechanism. Its primary function is to multiply the original gas estimation by a configured factor to ensure the transaction's success.
+
+# Parameters validation
+Certain methods within the contract components have specific requirements in order to enhance user experience and convenience. These requirements pertain to the validation of method parameters.
 
 # Methods
 ## Order management
