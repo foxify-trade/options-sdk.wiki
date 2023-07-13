@@ -1,1 +1,5 @@
-* [Foxify Options Documentation](https://docs.foxify.trade/foxify-options)
+* [Home](https://github.com/foxify-trade/options-sdk/wiki/Home)
+* [Installation](https://github.com/foxify-trade/options-sdk/wiki/Installation)
+* [Requirenments](https://github.com/foxify-trade/options-sdk/wiki/Requirements)
+* [Configuration](https://github.com/foxify-trade/options-sdk/wiki/Configuration)
+* [Quickstart](https://github.com/foxify-trade/options-sdk/wiki/Quick-start-(typescript))
