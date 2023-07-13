@@ -5,5 +5,8 @@
 * [Installation](https://github.com/foxify-trade/options-sdk/wiki/Installation)
 * [Configuration](https://github.com/foxify-trade/options-sdk/wiki/Configuration)
 * [Examples](https://github.com/foxify-trade/options-sdk/tree/master/examples)
+* Usage
+  * [API component](https://github.com/foxify-trade/options-sdk/wiki/Usage-of-API-component)
+  * [Contracts](https://github.com/foxify-trade/options-sdk/wiki/Usage-of-contracts-component)
 * Other
   * [Options documentation](https://docs.foxify.trade/foxify-options)
