@@ -1,5 +1,5 @@
 ```
-import { OptionsSdk } from '../src/sdk';
+import { OptionsSdk } from '@foxify.trade/options-sdk';
 
 const sdk = new OptionsSdk({
   api: {
