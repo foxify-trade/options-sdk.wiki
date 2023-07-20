@@ -1,4 +1,5 @@
 * [Home](https://github.com/foxify-trade/options-sdk/wiki/Home)
+* [Demo repository](https://github.com/foxify-trade/options-sdk-demo)
 * [Quickstart](https://github.com/foxify-trade/options-sdk/wiki/Quick-start-(typescript))
 * [SDK components](https://github.com/foxify-trade/options-sdk/wiki/SDK-components)
 * [Requirements](https://github.com/foxify-trade/options-sdk/wiki/Requirements)
